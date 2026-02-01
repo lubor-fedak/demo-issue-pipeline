@@ -1,0 +1,47 @@
+{
+  "customer": "AutoParts Manufacturing GmbH",
+  "incidents_last_90_days": [
+    {
+      "id": "INC0089234",
+      "date": "2026-01-28",
+      "severity": "P3",
+      "title": "Slow application response times",
+      "status": "Resolved",
+      "resolution": "Restarted application server, temporary fix",
+      "root_cause": "Memory leak in application - vendor notified",
+      "time_to_resolve_hours": 4
+    },
+    {
+      "id": "INC0088901",
+      "date": "2026-01-15",
+      "severity": "P3",
+      "title": "Database connection timeouts",
+      "status": "Resolved",
+      "resolution": "Increased connection pool size",
+      "root_cause": "Insufficient connection pool for peak load",
+      "time_to_resolve_hours": 2
+    },
+    {
+      "id": "INC0087456",
+      "date": "2025-12-20",
+      "severity": "P2",
+      "title": "Web server unresponsive",
+      "status": "Resolved",
+      "resolution": "Emergency failover to backup",
+      "root_cause": "Disk full - logs not rotated properly",
+      "time_to_resolve_hours": 1.5
+    },
+    {
+      "id": "INC0085123",
+      "date": "2025-11-28",
+      "severity": "P3",
+      "title": "Intermittent network latency",
+      "status": "Resolved",
+      "resolution": "Identified network congestion during backup window",
+      "root_cause": "Backup job overlapping with business hours",
+      "time_to_resolve_hours": 6
+    }
+  ],
+  "trend": "Increasing frequency - 4 incidents in 90 days vs 2 in previous quarter",
+  "pattern": "Multiple issues related to capacity and performance tuning"
+}

@@ -1,0 +1,22 @@
+From: Klaus Richter <k.richter@autoparts-mfg.de>
+To: support@kyndryl.com
+Subject: Urgent - Application performance issues before board meeting
+Date: Mon, 2 Feb 2026 09:15:00 +0100
+
+Hello Kyndryl Team,
+
+I hope this email finds you well.
+
+We are experiencing significant performance issues with our application servers since last Friday. Users are reporting slow response times, especially during morning hours (8-10 AM). Sometimes pages take 10-15 seconds to load, which is unacceptable for our production planning team.
+
+I'm not sure what's causing this - could be network, could be the servers, could be the database. We haven't made any changes on our side.
+
+This is becoming critical because our CIO, Dr. Schneider, has an important board presentation on Wednesday (Feb 5th) where she will demonstrate our new analytics dashboard. We absolutely cannot have performance issues during that presentation.
+
+Can you please investigate urgently and let me know what's happening?
+
+Best regards,
+Klaus Richter
+IT Director
+AutoParts Manufacturing GmbH
+Tel: +49 89 1234567

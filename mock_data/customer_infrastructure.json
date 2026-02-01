@@ -1,0 +1,64 @@
+{
+  "customer": "AutoParts Manufacturing GmbH",
+  "account_id": "APM-2024-DE",
+  "environment": {
+    "cloud_provider": "Microsoft Azure",
+    "region": "West Europe (Netherlands)",
+    "subscription": "AutoParts-Production",
+    "virtual_machines": [
+      {
+        "name": "apm-app-01",
+        "type": "Standard_D4s_v5",
+        "role": "Application Server",
+        "os": "RHEL 8.6",
+        "vcpus": 4,
+        "ram_gb": 16,
+        "last_patched": "2025-12-15"
+      },
+      {
+        "name": "apm-db-01",
+        "type": "Standard_E8s_v5",
+        "role": "Database Server (Azure SQL MI)",
+        "os": "Managed Instance",
+        "vcpus": 8,
+        "ram_gb": 64,
+        "storage_gb": 512,
+        "last_patched": "2025-11-20"
+      },
+      {
+        "name": "apm-web-01",
+        "type": "Standard_D2s_v5",
+        "role": "Web Server",
+        "os": "RHEL 8.6",
+        "vcpus": 2,
+        "ram_gb": 8,
+        "last_patched": "2026-01-10"
+      }
+    ],
+    "network": {
+      "vnet": "apm-prod-vnet",
+      "firewall": "Azure Firewall",
+      "load_balancer": "Azure Application Gateway - Basic SKU",
+      "expressroute": false
+    },
+    "monitoring": {
+      "tool": "Dynatrace",
+      "alerting": "Email only",
+      "coverage": "Partial - servers only, no APM"
+    },
+    "backup": {
+      "solution": "Azure Backup",
+      "frequency": "Daily",
+      "retention_days": 30,
+      "last_test": "2025-06-15"
+    }
+  },
+  "contract": {
+    "type": "Managed Infrastructure",
+    "sla": "99.5% availability",
+    "support_hours": "8x5",
+    "expires": "2027-03-31",
+    "monthly_value_eur": 12500
+  },
+  "notes": "Customer mentioned interest in cloud optimization during last QBR"
+}

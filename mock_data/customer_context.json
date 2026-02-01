@@ -1,0 +1,68 @@
+{
+  "customer": "AutoParts Manufacturing GmbH",
+  "account_id": "APM-2024-DE",
+  "relationship": {
+    "account_manager": "Thomas Weber",
+    "service_delivery_manager": "Elena Kowalski",
+    "tenure_years": 3,
+    "satisfaction_score": 7.2,
+    "last_qbr_date": "2025-11-15",
+    "next_qbr_date": "2026-02-15"
+  },
+  "communication_preferences": {
+    "primary_contact": {
+      "name": "Klaus Richter",
+      "role": "IT Director",
+      "email": "k.richter@autoparts-mfg.de",
+      "phone": "+49 89 1234567",
+      "preferred_channel": "Email",
+      "language": "English"
+    },
+    "escalation_contact": {
+      "name": "Dr. Maria Schneider",
+      "role": "CIO",
+      "email": "m.schneider@autoparts-mfg.de"
+    },
+    "response_expectations": "Same business day for P2+, 24h for P3"
+  },
+  "business_context": {
+    "industry": "Automotive Manufacturing",
+    "employees": 2500,
+    "locations": ["Munich HQ", "Stuttgart Plant", "Dresden Warehouse"],
+    "peak_business_hours": "06:00-18:00 CET",
+    "critical_periods": [
+      "Month-end closing (28th-3rd)",
+      "Production planning cycles (Mondays)"
+    ]
+  },
+  "upcoming_events": {
+    "important_dates": [
+      {
+        "date": "2026-02-05",
+        "event": "Board presentation on digital transformation",
+        "stakeholder": "CIO presenting to board",
+        "systems_involved": ["ERP", "Analytics Dashboard"],
+        "risk_level": "High"
+      },
+      {
+        "date": "2026-02-15",
+        "event": "Quarterly Business Review",
+        "stakeholder": "IT Director + Service Delivery Manager",
+        "systems_involved": ["All"],
+        "risk_level": "Medium"
+      }
+    ]
+  },
+  "relationship_notes": [
+    "Customer expressed frustration about repeat incidents in last QBR",
+    "Interested in cloud optimization - mentioned during casual conversation",
+    "Budget cycle starts in March - good time for proposals",
+    "CIO is new (joined 6 months ago), wants to modernize IT"
+  ],
+  "revenue_history": {
+    "current_monthly_eur": 12500,
+    "yoy_growth": "-5%",
+    "churn_risk": "Medium",
+    "expansion_potential": "High - interested in observability and automation"
+  }
+}

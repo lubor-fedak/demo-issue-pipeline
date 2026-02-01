@@ -1,0 +1,95 @@
+{
+  "internal_experts": {
+    "technical": [
+      {
+        "name": "Marcus Berg",
+        "role": "Senior Azure Architect",
+        "email": "marcus.berg@kyndryl.com",
+        "expertise": ["Azure Infrastructure", "Performance Optimization", "Cost Management"],
+        "location": "Amsterdam",
+        "availability": "Usually available 9-17 CET"
+      },
+      {
+        "name": "Sarah Mitchell",
+        "role": "Observability Practice Lead",
+        "email": "sarah.mitchell@kyndryl.com",
+        "expertise": ["Dynatrace", "Azure Monitor", "APM Implementation"],
+        "location": "London",
+        "availability": "Usually available 8-16 GMT"
+      },
+      {
+        "name": "Raj Patel",
+        "role": "Database Performance Specialist",
+        "email": "raj.patel@kyndryl.com",
+        "expertise": ["Azure SQL", "Performance Tuning", "Query Optimization"],
+        "location": "Dublin",
+        "availability": "Usually available 9-18 GMT"
+      },
+      {
+        "name": "Anna Lindqvist",
+        "role": "Network Engineer",
+        "email": "anna.lindqvist@kyndryl.com",
+        "expertise": ["Azure Networking", "ExpressRoute", "Load Balancing"],
+        "location": "Stockholm",
+        "availability": "Usually available 8-17 CET"
+      }
+    ],
+    "account_team": [
+      {
+        "name": "Thomas Weber",
+        "role": "Account Manager",
+        "email": "thomas.weber@kyndryl.com",
+        "responsibility": "Commercial relationship, contract renewals",
+        "location": "Munich"
+      },
+      {
+        "name": "Elena Kowalski",
+        "role": "Service Delivery Manager",
+        "email": "elena.kowalski@kyndryl.com",
+        "responsibility": "Day-to-day operations, incident management",
+        "location": "Warsaw"
+      }
+    ],
+    "sales_support": [
+      {
+        "name": "Henrik Larsen",
+        "role": "Solutions Architect - Sales",
+        "email": "henrik.larsen@kyndryl.com",
+        "expertise": ["Proposal Development", "Solution Design", "Pricing"],
+        "location": "Copenhagen"
+      },
+      {
+        "name": "Julia Santos",
+        "role": "Cloud Services Sales Specialist",
+        "email": "julia.santos@kyndryl.com",
+        "expertise": ["Azure Services", "Managed Services Packages"],
+        "location": "Lisbon"
+      }
+    ]
+  },
+  "escalation_path": {
+    "level_1": "Service Delivery Manager (Elena Kowalski)",
+    "level_2": "Regional Delivery Lead",
+    "level_3": "Country Manager Germany"
+  },
+  "service_offerings": {
+    "observability": {
+      "name": "Kyndryl Observability Services",
+      "description": "Full-stack monitoring with Dynatrace/Datadog",
+      "typical_monthly_cost_eur": "2000-5000",
+      "implementation_weeks": "2-4"
+    },
+    "managed_azure": {
+      "name": "Azure Managed Services Premium",
+      "description": "24x7 monitoring, proactive management, cost optimization",
+      "typical_monthly_cost_eur": "3000-8000",
+      "implementation_weeks": "1-2"
+    },
+    "automation": {
+      "name": "Infrastructure Automation",
+      "description": "Self-healing, auto-scaling, runbook automation",
+      "typical_monthly_cost_eur": "1500-4000",
+      "implementation_weeks": "4-8"
+    }
+  }
+}
